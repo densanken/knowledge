@@ -18,7 +18,7 @@
   },
   "packageManager": "pnpm@12.31.0+sha512.90cdfee8c65ef9820815252693b0ca14d16bb15283fb5729d82b37dc33c46f69a0dc2539c0cca8a7f737a5a1e20a351d630611ce0809504f824daa7e36f4b9d0",
   "dependencies": {
-    "@astrojs/cloudflare": "^14.0.0",
+    "@astrojs/cloudflare": "^15.0.0",
     "@astrojs/react": "^7.0.0",
     "@tailwindcss/vite": "^4.3.0",
     "astro": "^7.0.0",
